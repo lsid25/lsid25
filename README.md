@@ -1,9 +1,11 @@
+<p>
 <a href="https://lsid25.github.io/portfolio/">
   <picture>
     <source media="(max-width: 600px)" srcset="hello-phone.svg">
     <img src="hello.svg" width="100%" alt="Hi, I'm Sid. I build and support IT systems.">
   </picture>
 </a>
+</p>
 
 Networks, cloud, Linux and Windows. I also like Formula 1, early-2000s tech and running computers inside other computers.
 
